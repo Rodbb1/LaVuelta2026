@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Rodrigo Bedia Blanco" />
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026" />
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" type="image/x-icon" href="multimedia/favicon.ico" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la carrera">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con la vuelta">Juegos</a>
+            <a href="ayuda.html" title="Ayuda para el uso del sitio" aria-current="page">Ayuda</a>
+        </nav>
+    </header>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-hidden="true">>></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php"><img src="multimedia/admin.png" alt="" width="16" height="16" /> Admin</a>
+    </div>
+    <main>
+        <h2>Ayuda</h2>
+            <section>
+                <h3>Inicio</h3>
+                <p>Es la página principal de LaVuelta2026. Desde el menú de navegación, presente en todas las páginas, puedes ir a cualquier apartado del sitio, y pulsando el título LaVuelta2026 de la cabecera vuelves siempre a esta página. La opción del menú de la página en la que estás aparece resaltada y, bajo la cabecera, las migas de navegación te indican el camino desde el inicio. En móviles y tabletas el menú está oculto: pulsa el botón ☰ de la cabecera para abrirlo y el botón x para cerrarlo. Todas las páginas tienen un buscador bajo la cabecera, junto al enlace Admin: escribe un texto y pulsa la lupa o la tecla Intro para resaltar en amarillo todas sus apariciones en la página, sin distinguir mayúsculas de minúsculas. Cada nueva búsqueda quita el resaltado de la anterior. En esta página se muestra además un carrusel «Instantáneas de LaVuelta» con cinco fotografías de La Vuelta 2026 obtenidas de Flickr, que cambian solas cada 3 segundos, y debajo una sección de noticias sobre La Vuelta y el equipo Lotto-Intermarché, cada una con su titular, su entradilla y un enlace a la fuente.</p>
+            </section>
+
+            <section>
+                <h3>Ciclista</h3>
+                <p>Muestra la información sobre el ciclista Vito Braet, del equipo Lotto Intermarché: sus datos personales con su fotografía, los equipos en los que ha competido, una tabla con los resultados de la temporada 2025 y un apartado multimedia con el vídeo de presentación del equipo y un audio sobre su historia.</p>
+            </section>
+
+            <section>
+                <h3>Equipo</h3>
+                <p>Presenta al equipo Lotto-Intermarché: al cargar la página se muestran su nombre, su código UCI, el país al que representa, su director, su categoría y un enlace a su ficha oficial en la web de La Vuelta. Debajo aparece la alineación real del equipo en La Vuelta 2026, leída de un fichero de datos y ordenada por dorsal: cada corredor tiene una ficha con su nombre y apellidos, un icono, su dorsal, su fecha de nacimiento y su nacionalidad.</p>
+            </section>
+
+            <section>
+                <h3>Etapa</h3>
+                <p>Muestra la información de la etapa 16, de Cortegana a La Rábida-Palos de la Frontera. Al entrar, pulsa el selector «Selecciona el archivo xml de la etapa» y elige el archivo etapaEsquema.xml desde tu equipo. Una vez leído, el título pasa a indicar el número, la salida, la meta y la fecha de la etapa, y aparecen sus datos generales (longitud, desnivel, tiempo del ganador, velocidad media y coordenadas de salida y meta) con sus referencias, las clasificaciones de la etapa, general y por equipos, las fotografías, vídeos y audios de la etapa, el perfil de altimetría y un mapa dinámico con el recorrido y un marcador en la salida. El mapa se puede mover y ampliar con el ratón o con los dedos.</p>
+            </section>
+
+           <section>
+                <h3>Meteorología</h3>
+                <p>Muestra información sobre Cortegana, la ciudad de salida de la etapa 16: su nombre y país, su gentilicio, su población y las coordenadas de su centro. Debajo aparece el tiempo meteorológico actual en Cortegana, obtenido de OpenWeatherMap: un icono con el estado del cielo, la temperatura, la sensación térmica, la humedad, la presión atmosférica, la velocidad y dirección del viento y las horas de salida y puesta del sol. Estos datos se generan al cargar la página.</p>
+            </section>
+
+            <section>
+                <h3>Clasificaciones</h3>
+                <p>Muestra las clasificaciones oficiales de La Vuelta 2026 tras la última etapa cargada en la base de datos: la clasificación de esa etapa, la clasificación general individual (suma de tiempos con bonificaciones y penalizaciones, sin los corredores que han abandonado) y la clasificación general por equipos (suma de los tres mejores tiempos de cada equipo en cada etapa). Cada tabla incluye un enlace para volver al principio de la página. Si la base de datos todavía no tiene datos, la página lo indica.</p>
+            </section>
+
+            <section>
+                <h3>Admin</h3>
+                <p>Junto al buscador, en todas las páginas, está el enlace Admin, que lleva a la zona privada de administración. Tras iniciar sesión con el usuario administrador se puede crear, borrar o reinicializar la base de datos, cargar las etapas (CSV), los equipos y corredores (JSON) y los abandonos (XML), y obtener las clasificaciones hasta la etapa indicada, que se descargan de la web oficial de La Vuelta. El resultado de cada operación aparece en «Mensajes de las acciones». Para salir, pulsa «Cerrar sesión».</p>
+            </section>
+
+            <section>
+                <h3>Juegos</h3>
+                <p>Contiene el juego «¿Conoces la etapa?», un formulario de preguntas sobre la etapa 16 de La Vuelta, de Cortegana a La Rábida-Palos de la Frontera: número, fecha, salida, llegada, tipo, hitos, dificultad, longitud, desnivel y una breve descripción, además de tu nombre. Al pulsar «Enviar respuestas» se corrigen las preguntas sobre los datos de la etapa y debajo del formulario aparece un mensaje con tu nombre, los puntos obtenidos, la dureza que has asignado a la etapa y tu descripción. Puedes cambiar las respuestas y volver a enviarlas: el mensaje se actualiza con la nueva puntuación.</p>
+            </section>
+
+            <section>
+                <h3>Ayuda</h3>
+                <p>Este documento explica para qué sirve cada una de las opciones del menú de navegación de LaVuelta2026 y qué información o funciones puedes encontrar en ellas. Consúltalo cuando no sepas dónde encontrar un contenido o cómo usar una página. La ayuda se irá ampliando a medida que se incorporen nuevas funcionalidades al sitio.</p>
+            </section>
+    </main>
+    <footer>
+        <p>Rodrigo Bedia Blanco</p>
+        <address><a href="mailto:UO306153@uniovi.es">UO306153@uniovi.es</a></address>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!ELEMENT etapa (nombre, longitud, fecha, tiempoGanador, velocidadMedia, desnivel,
+                 salida, llegada, tipo, referencias, fotografias, videos, sonidos,
+                 hitos?, puntosAnonimos?,
+                 clasificacionEtapa, clasificacionGeneral, clasificacionEquipos)>
+<!ATTLIST etapa numero CDATA #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad CDATA #FIXED "km">
+
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempoGanador (#PCDATA)>
+
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia unidad CDATA #FIXED "km/h">
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #FIXED "m">
+
+<!ELEMENT salida (lugar, coordenadas)>
+<!ELEMENT llegada (lugar, coordenadas)>
+<!ELEMENT lugar (#PCDATA)>
+
+<!ELEMENT coordenadas (coordLongitud, latitud, altitud)>
+<!ELEMENT coordLongitud (#PCDATA)>
+<!ATTLIST coordLongitud unidad CDATA "grados">
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA "grados">
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA "m">
+
+<!ELEMENT tipo EMPTY>
+<!ATTLIST tipo valor (llana | montana | crono_individual | crono_equipos | media_montaña) #REQUIRED>
+
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT fotografias (fotografia, (fotografia, (fotografia, (fotografia, fotografia?)?)?)?)>
+<!ELEMENT fotografia EMPTY>
+<!ATTLIST fotografia archivo CDATA #REQUIRED>
+
+<!ELEMENT videos (video, (video, video?)?)>
+<!ELEMENT video EMPTY>
+<!ATTLIST video archivo CDATA #REQUIRED>
+
+<!ELEMENT sonidos (sonido, (sonido, sonido?)?)>
+<!ELEMENT sonido EMPTY>
+<!ATTLIST sonido archivo CDATA #REQUIRED>
+
+<!ELEMENT hitos (hito+)>
+<!ELEMENT hito (nombre?, coordenadas, distanciaSalida)>
+<!ATTLIST hito tipo (puerto_especial | puerto_1 | puerto_2 | puerto_3 | puerto_bonificado |
+                     sprint_intermedio | sprint_bonificado) #REQUIRED>
+
+<!ELEMENT distanciaSalida (#PCDATA)>
+<!ATTLIST distanciaSalida unidad CDATA #FIXED "km">
+
+<!ELEMENT puntosAnonimos (punto+)>
+<!ELEMENT punto (nombre?, coordenadas, distanciaSalida)>
+
+<!ELEMENT clasificacionEtapa (clasificado, clasificado, clasificado)>
+<!ELEMENT clasificacionGeneral (clasificado, clasificado, clasificado)>
+<!ELEMENT clasificado (corredor, equipo, tiempo?, diferencia?)>
+<!ATTLIST clasificado puesto (1 | 2 | 3) #REQUIRED>
+<!ELEMENT corredor (#PCDATA)>
+<!ELEMENT equipo (#PCDATA)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT diferencia (#PCDATA)>
+
+<!ELEMENT clasificacionEquipos (equipoClasificado, equipoClasificado, equipoClasificado)>
+<!ELEMENT equipoClasificado (equipo, diferencia?)>
+<!ATTLIST equipoClasificado puesto (1 | 2 | 3) #REQUIRED>

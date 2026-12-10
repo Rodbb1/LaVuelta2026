@@ -1,0 +1,303 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Rodrigo Bedia Blanco */
+/*  Correo electrónico (uniovi): UO306153@uniovi.es */
+/*  Grupo de laboratorio:                */
+/* ***************************************/
+
+/* Estructura general del documento (Grid Layout, áreas) */
+/*Especificidad: 001*/
+body {
+    display: grid;
+    grid-template-areas: "cabecera" "migas" "herramientas" "contenido" "pie";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr auto;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/*Especificidad: 001*/
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1em;
+}
+
+/*Especificidad: 002*/
+header > button {
+    display: none;
+}
+
+/*Especificidad: 002*/
+header + nav {
+    grid-area: migas;
+}
+
+/* Contenedor Herramientas: buscador y acceso a Admin */
+/*Especificidad: 002*/
+body > div {
+    grid-area: herramientas;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em 0 1em;
+}
+
+/*Especificidad: 001*/
+search {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.3em 0.5em;
+    border: 1px solid var(--color-negro);
+}
+
+/*Especificidad: 003*/
+body > div > a {
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+    padding: 0.3em 0;
+}
+
+/*Especificidad: 001*/
+main {
+    grid-area: contenido;
+}
+
+/*Especificidad: 001*/
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em 1em;
+}
+
+/* Menú de navegación de la cabecera */
+/*Especificidad: 002*/
+header nav {
+    display: flex;
+    gap: 1em;
+}
+
+/* Datos personales del ciclista (Flexbox) */
+/*Especificidad: 002*/
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/*Especificidad: 003*/
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/*Especificidad: 003*/
+section:has(picture) > picture {
+    order: 1;
+}
+
+/*Especificidad: 003*/
+section:has(picture) > ul {
+    order: 2;
+    list-style: none;
+    padding: 0 0 0 2em;
+}
+
+/* Apartado multimedia (Flexbox) */
+/*Especificidad: 002*/
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Alineación de corredores (Grid Layout) */
+/*Especificidad: 003*/
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/*Especificidad: 004*/
+section:has(article + article) > h3 {
+    grid-column: 1 / -1;
+}
+
+/* Formulario del juego (Flexbox, ejercicio 10 opcional P6) */
+/*Especificidad: 001*/
+form {
+    width: fit-content;
+    max-width: 100%;
+}
+
+/*Especificidad: 002*/
+form > fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+    min-width: 0;
+}
+
+/*Especificidad: 002*/
+fieldset > fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3em;
+    border: none;
+    padding: 0;
+    margin: 0.5em 0;
+}
+
+/*Especificidad: 002*/
+fieldset > textarea {
+    align-self: stretch;
+}
+
+/*Especificidad: 002*/
+fieldset > button {
+    align-self: center;
+}
+
+/* Carrusel de imágenes de index.html */
+/*Especificidad: 003*/
+article h2 + img {
+    display: block;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* Mapa dinámico de etapa.html */
+/*Especificidad: 002*/
+main > div {
+    height: 450px;
+    max-width: 900px;
+    margin-bottom: 1em;
+}
+
+/* Tablas de clasificaciones generadas en clasificaciones.php */
+/*Especificidad: 001*/
+pre {
+    overflow-x: auto;
+}
+
+/* Adaptabilidad: tabletas */
+@media (max-width: 1024px) {
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /*Especificidad: 001*/
+    header {
+        flex-direction: column;
+    }
+
+    /*Especificidad: 002*/
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /*Especificidad: 002*/
+    header nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
+        align-self: stretch;
+    }
+
+    /*Especificidad: 012*/
+    header nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+        margin-bottom: 0.5em;
+    }
+
+    /*Especificidad: 003*/
+    header nav a {
+        flex: 1;
+        text-align: center;
+    }
+
+    /*Especificidad: 002*/
+    header + nav {
+        display: none;
+    }
+
+    /*Especificidad: 001, 001, 001*/
+    img, video, audio {
+        max-width: 100%;
+    }
+
+    /*Especificidad: 001, 001*/
+    img, video {
+        height: auto;
+    }
+}
+
+/* Adaptabilidad: móviles */
+@media (max-width: 768px) {
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+    }
+
+    /*Especificidad: 002*/
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.8em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
+    }
+
+    /*Especificidad: 002*/
+    header nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
+    }
+
+    /*Especificidad: 012*/
+    header nav.abierto {
+        gap: 1em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
+    }
+
+    /*Especificidad: 002*/
+    body > div {
+        justify-self: stretch; /*ADVERTENCIA: redefinición de la propiedad con valor original end */
+    }
+
+    /*Especificidad: 001*/
+    search {
+        flex: 1;
+    }
+
+    /*Especificidad: 011*/
+    input[type="search"] {
+        flex: 1;
+        min-width: 0;
+    }
+
+    /*Especificidad: 003*/
+    article h2 + img {
+        width: 100%;
+        max-width: none; /*ADVERTENCIA: redefinición de la propiedad con valor original 640px */
+    }
+
+    /*Especificidad: 002*/
+    main > div {
+        height: 350px; /*ADVERTENCIA: redefinición de la propiedad con valor original 450px */
+        max-width: none; /*ADVERTENCIA: redefinición de la propiedad con valor original 900px */
+    }
+}

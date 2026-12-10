@@ -1,0 +1,187 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Rodrigo Bedia Blanco" />
+    <meta name="description" content="Documento juegos.html del proyecto LaVuelta2026" />
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" type="image/x-icon" href="multimedia/favicon.ico" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <script src="js/formulario.js" defer></script>
+</head>
+
+<body>
+    <!-- contenido de juegos.html -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la carrera">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con la vuelta" aria-current="page">Juegos</a>
+            <a href="ayuda.html" title="Ayuda para el uso del sitio">Ayuda</a>
+        </nav>
+    </header>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-hidden="true">>></li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php"><img src="multimedia/admin.png" alt="" width="16" height="16" /> Admin</a>
+    </div>
+    <main>
+        <h2>Juegos</h2>
+
+        <!-- Tarea 8.1: Introducción al juego -->
+        <h3>¿Conoces la etapa?</h3>
+        <p>Responde a este juego de 10 preguntas sobre los datos técnicos y el recorrido de la etapa. Puedes consultar toda la información necesaria en la sección Etapa del sitio web.</p>
+
+        <!-- Tarea 8.2: Formulario -->
+        <form>
+            <fieldset>
+                <legend>Cortegana a La Rábida-Palos de la Frontera</legend>
+
+                <!-- Tarea 8.3: Número de la etapa (entre 1 y 21) -->
+                <label for="numeroEtapa">1. ¿Cuál es el número de la etapa?</label>
+                <input type="number" id="numeroEtapa" name="numeroEtapa" min="1" max="21" step="1" />
+
+                <!-- Tarea 8.4: Fecha de celebración de la etapa -->
+                <label for="fechaEtapa">2. ¿En qué fecha se celebra la etapa?</label>
+                <input type="date" id="fechaEtapa" name="fechaEtapa" min="2026-08-22" max="2026-09-13" />
+
+                <!-- Tarea 8.5 (Parte 1): Lugar de salida -->
+                <label for="salidaEtapa">3. ¿Cuál es la ciudad o lugar de salida de la etapa?</label>
+                <select id="salidaEtapa" name="salidaEtapa">
+                    <option value="" selected disabled>Seleccione una opción</option>
+                    <option value="monaco">Mónaco</option>
+                    <option value="gruissan">Gruissan</option>
+                    <option value="andorra">Andorra la Vella</option>
+                    <option value="falset">Falset</option>
+                    <option value="alcossebre">Alcossebre</option>
+                    <option value="vall-dalba">Vall d'Alba</option>
+                    <option value="pucol">Puçol</option>
+                    <option value="villajoyosa">Villajoyosa</option>
+                    <option value="alcaraz">Alcaraz</option>
+                    <option value="cartagena">Cartagena</option>
+                    <option value="vera">Vera</option>
+                    <option value="almunecar">Almuñécar</option>
+                    <option value="jaen">Jaén</option>
+                    <option value="palma-del-rio">Palma del Río</option>
+                    <option value="cortegana">Cortegana</option>
+                    <option value="dos-hermanas">Dos Hermanas</option>
+                    <option value="el-puerto">El Puerto de Santa María</option>
+                    <option value="velez-malaga">Vélez-Málaga</option>
+                    <option value="la-calahorra">La Calahorra</option>
+                    <option value="granada">Granada</option>
+                </select>
+
+                <!-- Tarea 8.5 (Parte 2): Lugar de llegada -->
+                <label for="llegadaEtapa">4. ¿Cuál es la ciudad o lugar de llegada de la etapa?</label>
+                <select id="llegadaEtapa" name="llegadaEtapa">
+                    <option value="" selected disabled>Seleccione una opción</option>
+                    <option value="monaco">Mónaco</option>
+                    <option value="manosque">Manosque</option>
+                    <option value="font-romeu">Font-Romeu</option>
+                    <option value="andorra">Andorra la Vella</option>
+                    <option value="roquetes">Roquetes</option>
+                    <option value="castello">Castelló</option>
+                    <option value="valdelinares">Aramón Valdelinares</option>
+                    <option value="xeraco">Xeraco</option>
+                    <option value="aitana">Alto de Aitana</option>
+                    <option value="elche">Elche</option>
+                    <option value="lorca">Lorca</option>
+                    <option value="calar-alto">Calar Alto</option>
+                    <option value="loja">Loja</option>
+                    <option value="pandera">Sierra de la Pandera</option>
+                    <option value="cordoba">Córdoba</option>
+                    <option value="la-rabida">La Rábida-Palos de la Frontera</option>
+                    <option value="sevilla">Sevilla</option>
+                    <option value="jerez">Jerez de la Frontera</option>
+                    <option value="penas-blancas">Peñas Blancas</option>
+                    <option value="collado-alguacil">Collado del Alguacil</option>
+                    <option value="granada">Granada</option>
+                </select>
+
+                <!-- Tarea 8.6: Tipo de etapa (Selección única - radio) -->
+                <fieldset>
+                    <legend>5. ¿Cuál es el tipo de etapa?</legend>
+                    <input type="radio" id="tipoLlana" name="tipoEtapa" value="llana" />
+                    <label for="tipoLlana">Llana</label>
+                    <input type="radio" id="tipoMediaMontana" name="tipoEtapa" value="media_montana" />
+                    <label for="tipoMediaMontana">Media montaña</label>
+                    <input type="radio" id="tipoMontana" name="tipoEtapa" value="montana" />
+                    <label for="tipoMontana">Montaña</label>
+                    <input type="radio" id="tipoCRI" name="tipoEtapa" value="cri" />
+                    <label for="tipoCRI">Contrarreloj individual</label>
+                    <input type="radio" id="tipoCRE" name="tipoEtapa" value="cre" />
+                    <label for="tipoCRE">Contrarreloj por equipos</label>
+                </fieldset>
+
+                <!-- Tarea 8.7: Hitos presentes en la etapa (Selección múltiple - checkbox) -->
+                <fieldset>
+                    <legend>6. ¿Qué hitos están presentes en la etapa?</legend>
+                    <input type="checkbox" id="hitoPuerto" name="hitos" value="puerto_montana" />
+                    <label for="hitoPuerto">Puerto de montaña</label>
+                    <input type="checkbox" id="hitoEspecial" name="hitos" value="puerto_especial" />
+                    <label for="hitoEspecial">Puerto categoría especial</label>
+                    <input type="checkbox" id="hitoSprintIntermedio" name="hitos" value="sprint_intermedio" />
+                    <label for="hitoSprintIntermedio">Sprint intermedio</label>
+                    <input type="checkbox" id="hitoSprintBonificado" name="hitos" value="sprint_bonificado" />
+                    <label for="hitoSprintBonificado">Sprint bonificado</label>
+                    <input type="checkbox" id="hitoSinHitos" name="hitos" value="sin_hitos" />
+                    <label for="hitoSinHitos">Sin hitos</label>
+                </fieldset>
+
+                <!-- Tarea 8.8: Valoración de la dureza (1 a 10 - range) -->
+                <label for="durezaEtapa">7. Valora la dificultad de la etapa (entre 1 y 10):</label>
+                <input type="range" id="durezaEtapa" name="durezaEtapa" min="1" max="10" step="1" />
+
+                <!-- Tarea 8.9: Longitud de la etapa en km -->
+                <label for="longitudEtapa">8. ¿Cuál es la longitud de la etapa (en kilómetros)?</label>
+                <input type="number" id="longitudEtapa" name="longitudEtapa" min="1" max="300" step="0.1" />
+
+                <!-- Tarea 8.10: Desnivel acumulado de la etapa -->
+                <label for="desnivelEtapa">9. ¿Cuál es el desnivel acumulado de la etapa (en metros)?</label>
+                <input type="number" id="desnivelEtapa" name="desnivelEtapa" min="0" max="6000" step="1" />
+
+                <!-- Tarea 8.11: Respuesta libre (Descripción de la etapa) -->
+                <label for="descripcionEtapa">10. Describe brevemente la etapa:</label>
+                <textarea id="descripcionEtapa" name="descripcionEtapa" rows="4"></textarea>
+
+                <!-- Tarea 8.12: Nombre del participante -->
+                <label for="nombreParticipante">Nombre del participante:</label>
+                <input type="text" id="nombreParticipante" name="nombreParticipante" />
+
+                <!-- Tarea 8.13: Botón de envío -->
+                <button type="submit">Enviar respuestas</button>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <p>Rodrigo Bedia Blanco</p>
+        <address><a href="mailto:UO306153@uniovi.es">UO306153@uniovi.es</a></address>
+    </footer>
+</body>
+</html>

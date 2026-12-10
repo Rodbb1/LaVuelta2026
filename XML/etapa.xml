@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa numero="16">
+    <nombre>Cortegana a La Rábida-Palos de la Frontera</nombre>
+    <longitud unidad="km">181.1</longitud>
+    <fecha>08-09-2026</fecha>
+    <tiempoGanador>3h:56:33</tiempoGanador>
+    <velocidadMedia unidad="km/h">45.9</velocidadMedia>
+    <desnivel unidad="m">2256</desnivel>
+    <salida>
+        <lugar>Cortegana</lugar>
+        <coordenadas>
+            <coordLongitud unidad="grados">-6.8199</coordLongitud>
+            <latitud unidad="grados">37.9145</latitud>
+            <altitud unidad="m">612</altitud>
+        </coordenadas>
+    </salida>
+    <llegada>
+        <lugar>La Rábida-Palos de la Frontera</lugar>
+        <coordenadas>
+            <coordLongitud unidad="grados">-6.9233</coordLongitud>
+            <latitud unidad="grados">37.2015</latitud>
+            <altitud unidad="m">8</altitud>
+        </coordenadas>
+    </llegada>
+    <tipo valor="media_montaña"/>
+    <referencias>
+        <referencia>Ayuntamiento de Cortegana. (s. f.). Patrimonio histórico, castillo medieval y entorno natural de Cortegana. Portal oficial de Turismo y Cultura de Cortegana. https://www.cortegana.es</referencia>
+        <referencia>Manzano Manzano, J. (1992). La Rábida: El monasterio franciscano y los Lugares Colombinos. Ediciones de la Universidad de Huelva / CSIC.</referencia>
+        <referencia>Instituto de Estadística y Cartografía de Andalucía (IECA). (2020). Fichas municipales: Cortegana y Palos de la Frontera. Junta de Andalucía. https://www.juntadeandalucia.es/institutodeestadisticaycartografia/sima/</referencia>
+    </referencias>
+    <fotografias>
+        <fotografia archivo="multimedia/1.jpg"/>
+        <fotografia archivo="multimedia/2.jpg"/>
+        <fotografia archivo="multimedia/3.jpg"/>
+        <fotografia archivo="multimedia/4.jpg"/>
+        <fotografia archivo="multimedia/5.jpg"/>
+    </fotografias>
+    <videos>
+        <video archivo="multimedia/corto_etapa16.mp4"/>
+        <video archivo="multimedia/resumen_etapa16.mp4"/>
+    </videos>
+    <sonidos>
+        <sonido archivo="multimedia/podcast.mp4"/>
+    </sonidos>
+        <hitos>
+        <hito tipo="sprint_intermedio">
+            <nombre>Villarrasa</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.5900</coordLongitud>
+                <latitud unidad="grados">37.3500</latitud>
+                <altitud unidad="m">73</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">114.5</distanciaSalida>
+        </hito>
+        <hito tipo="sprint_bonificado">
+            <nombre>Villarrasa</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.5900</coordLongitud>
+                <latitud unidad="grados">37.3500</latitud>
+                <altitud unidad="m">73</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">114.5</distanciaSalida>
+        </hito>
+    </hitos>
+    <puntosAnonimos>
+        <punto>
+            <nombre>Fuenteheridos</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.7300</coordLongitud>
+                <latitud unidad="grados">37.8800</latitud>
+                <altitud unidad="m">733</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">21.9</distanciaSalida>
+        </punto>
+        <punto>
+            <nombre>Aracena</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.5600</coordLongitud>
+                <latitud unidad="grados">37.8900</latitud>
+                <altitud unidad="m">714</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">31.4</distanciaSalida>
+        </punto>
+        <punto>
+            <nombre>Minas de Riotinto</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.5900</coordLongitud>
+                <latitud unidad="grados">37.7000</latitud>
+                <altitud unidad="m">422</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">63.1</distanciaSalida>
+        </punto>
+        <punto>
+            <nombre>La Palma del Condado</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.5500</coordLongitud>
+                <latitud unidad="grados">37.3800</latitud>
+                <altitud unidad="m">81</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">111</distanciaSalida>
+        </punto>
+        <punto>
+            <nombre>Villarrasa</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.5900</coordLongitud>
+                <latitud unidad="grados">37.3500</latitud>
+                <altitud unidad="m">73</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">114.5</distanciaSalida>
+        </punto>
+        <punto>
+            <nombre>Lucena del Puerto</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.7200</coordLongitud>
+                <latitud unidad="grados">37.3000</latitud>
+                <altitud unidad="m">89</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">136</distanciaSalida>
+        </punto>
+        <punto>
+            <nombre>Moguer</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.8400</coordLongitud>
+                <latitud unidad="grados">37.2700</latitud>
+                <altitud unidad="m">56</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">147.2</distanciaSalida>
+        </punto>
+        <punto>
+            <nombre>Palos de la Frontera</nombre>
+            <coordenadas>
+                <coordLongitud unidad="grados">-6.8900</coordLongitud>
+                <latitud unidad="grados">37.2300</latitud>
+                <altitud unidad="m">10</altitud>
+            </coordenadas>
+            <distanciaSalida unidad="km">155.4</distanciaSalida>
+        </punto>
+    </puntosAnonimos>
+    <clasificacionEtapa>
+        <clasificado puesto="1">
+            <corredor>Matthew Brennan</corredor>
+            <equipo>Team Visma | Lease a Bike</equipo>
+            <tiempo>3h:56:33</tiempo>
+        </clasificado>
+        <clasificado puesto="2">
+            <corredor>Bryan Coquard</corredor>
+            <equipo>Cofidis</equipo>
+            <diferencia>0h:00:00</diferencia>
+        </clasificado>
+        <clasificado puesto="3">
+            <corredor>Vito Braet</corredor>
+            <equipo>Lotto Intermarché</equipo>
+            <diferencia>0h:00:00</diferencia>
+        </clasificado>
+    </clasificacionEtapa>
+    <clasificacionGeneral>
+        <clasificado puesto="1">
+            <corredor>Enric Mas</corredor>
+            <equipo>Movistar Team</equipo>
+            <tiempo>56h:02:29</tiempo>
+        </clasificado>
+        <clasificado puesto="2">
+            <corredor>Felix Gall</corredor>
+            <equipo>Decathlon CMA CGM Team</equipo>
+            <diferencia>0h:02:06</diferencia>
+        </clasificado>
+        <clasificado puesto="3">
+            <corredor>Primož Roglič</corredor>
+            <equipo>Red Bull - BORA - hansgrohe</equipo>
+            <diferencia>0h:02:10</diferencia>
+        </clasificado>
+    </clasificacionGeneral>
+    <clasificacionEquipos>
+        <equipoClasificado puesto="1">
+            <equipo>Decathlon CMA CGM Team</equipo>
+        </equipoClasificado>
+        <equipoClasificado puesto="2">
+            <equipo>XDS Astana Team</equipo>
+            <diferencia>0h:57:32</diferencia>
+        </equipoClasificado>
+        <equipoClasificado puesto="3">
+            <equipo>Bahrain Victorious</equipo>
+            <diferencia>1h:11:15</diferencia>
+        </equipoClasificado>
+    </clasificacionEquipos>
+</etapa>

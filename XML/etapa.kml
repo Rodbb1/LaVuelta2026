@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Style id="salidaMeta">
+      <IconStyle>
+        <color>ff0000ff</color>
+      </IconStyle>
+    </Style>
+    <Style id="anonimo">
+      <IconStyle>
+        <color>ff00ffff</color>
+      </IconStyle>
+    </Style>
+    <Style id="sprint">
+      <IconStyle>
+        <color>ffff0000</color>
+      </IconStyle>
+    </Style>
+    <Style id="puerto">
+      <IconStyle>
+        <color>ff00ff00</color>
+      </IconStyle>
+    </Style>
+    <Placemark>
+      <name>Salida: Cortegana</name>
+      <styleUrl>#salidaMeta</styleUrl>
+      <Point>
+        <coordinates>-6.8199,37.9145,612</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>sprint_intermedio: Villarrasa</name>
+      <styleUrl>#sprint</styleUrl>
+      <Point>
+        <coordinates>-6.5900,37.3500,73</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>sprint_bonificado: Villarrasa</name>
+      <styleUrl>#sprint</styleUrl>
+      <Point>
+        <coordinates>-6.5900,37.3500,73</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fuenteheridos</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.7300,37.8800,733</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aracena</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.5600,37.8900,714</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Minas de Riotinto</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.5900,37.7000,422</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Palma del Condado</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.5500,37.3800,81</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Villarrasa</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.5900,37.3500,73</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lucena del Puerto</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.7200,37.3000,89</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Moguer</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.8400,37.2700,56</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palos de la Frontera</name>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-6.8900,37.2300,10</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: La Rábida-Palos de la Frontera</name>
+      <styleUrl>#salidaMeta</styleUrl>
+      <Point>
+        <coordinates>-6.9233,37.2015,8</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cortegana a La Rábida-Palos de la Frontera</name>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+-6.8199,37.9145,612
+-6.7300,37.8800,733
+-6.5600,37.8900,714
+-6.5900,37.7000,422
+-6.5500,37.3800,81
+-6.5900,37.3500,73
+-6.7200,37.3000,89
+-6.8400,37.2700,56
+-6.8900,37.2300,10
+-6.9233,37.2015,8
+</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

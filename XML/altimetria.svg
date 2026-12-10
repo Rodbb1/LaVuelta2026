@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1000 580" width="640" height="371">
+  <rect x="0" y="0" width="1000" height="580" style="fill:white;stroke:black;stroke-width:1" />
+  <line x1="70.0" y1="358.1" x2="70.0" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="75.0" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 75.0 295)">Cortegana / 612 m</text>
+  <text x="58.0" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">0.0</text>
+  <line x1="174.0" y1="330.0" x2="174.0" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="179.0" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 179.0 295)">Fuenteheridos / 733 m</text>
+  <text x="162.0" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">21.9</text>
+  <line x1="219.1" y1="334.4" x2="219.1" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="224.1" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 224.1 295)">Aracena / 714 m</text>
+  <text x="207.1" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">31.4</text>
+  <line x1="369.6" y1="402.1" x2="369.6" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="374.6" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 374.6 295)">Minas de Riotinto / 422 m</text>
+  <text x="357.6" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">63.1</text>
+  <line x1="597.1" y1="481.2" x2="597.1" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="602.1" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 602.1 295)">La Palma del Condado / 81 m</text>
+  <text x="585.1" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">111.0</text>
+  <line x1="613.7" y1="483.1" x2="613.7" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="618.7" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 618.7 295)">Villarrasa / 73 m</text>
+  <text x="601.7" y="540" font-size="12" font-family="Verdana, sans-serif" fill="black">114.5</text>
+  <line x1="715.8" y1="479.4" x2="715.8" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="720.8" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 720.8 295)">Lucena del Puerto / 89 m</text>
+  <text x="703.8" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">136.0</text>
+  <line x1="769.0" y1="487.0" x2="769.0" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="774.0" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 774.0 295)">Moguer / 56 m</text>
+  <text x="757.0" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">147.2</text>
+  <line x1="808.0" y1="497.7" x2="808.0" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="813.0" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 813.0 295)">Palos de la Frontera / 10 m</text>
+  <text x="796.0" y="540" font-size="12" font-family="Verdana, sans-serif" fill="black">155.4</text>
+  <line x1="930.0" y1="498.1" x2="930.0" y2="300" style="stroke:black;stroke-width:1;stroke-dasharray:4" />
+  <text x="935.0" y="295" font-size="13" font-family="Verdana, sans-serif" fill="black" transform="rotate(-90 935.0 295)">La Rábida-Palos de la Frontera / 8 m</text>
+  <text x="918.0" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">181.1</text>
+  <polyline points="70,500 70.0,358.1 174.0,330.0 219.1,334.4 369.6,402.1 597.1,481.2 613.7,483.1 715.8,479.4 769.0,487.0 808.0,497.7 930.0,498.1 930,500 70,500" style="fill:#A50000;stroke:black;stroke-width:2" />
+  <text x="960" y="522" font-size="12" font-family="Verdana, sans-serif" fill="black">km</text>
+  <text x="390.0" y="570" font-size="16" font-family="Verdana, sans-serif" fill="black">Desnivel positivo: 2256 m</text>
+</svg>
